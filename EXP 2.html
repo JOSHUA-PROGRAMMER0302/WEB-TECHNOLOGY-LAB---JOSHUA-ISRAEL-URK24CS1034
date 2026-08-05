@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Resume Builder - Profile Entry</title>
+</head>
+<body>
+
+<h2>Resume Builder Data Form</h2>
+
+<form action="#" method="post">
+
+    <!-- Text Input -->
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+    <!-- Email Input -->
+    <label for="contact_email">Professional Email:</label><br>
+    <input type="email" id="contact_email" name="contact_email" placeholder="Enter your email" required><br><br>
+
+    <!-- Password -->
+    <label for="account_password">Account Password:</label><br>
+    <input type="password" id="account_password" name="account_password" required><br><br>
+
+    <!-- Number -->
+    <label for="experience">Years of Experience:</label><br>
+    <input type="number" id="experience" name="experience" min="0" max="50"><br><br>
+
+    <!-- Date -->
+    <label for="start_date">Available Start Date:</label><br>
+    <input type="date" id="start_date" name="start_date"><br><br>
+
+    <!-- Radio Buttons -->
+    <label>Work Model Preference:</label><br>
+    <input type="radio" name="work_model" value="remote"> Remote
+    <input type="radio" name="work_model" value="onsite"> On-site<br><br>
+
+    <!-- Checkbox -->
+    <label>Core Skills (Select up to 3):</label><br>
+    <input type="checkbox" name="skills" value="python"> Python
+    <input type="checkbox" name="skills" value="java"> Java
+    <input type="checkbox" name="skills" value="sql"> SQL<br><br>
+
+    <!-- Dropdown -->
+    <label for="job_role">Target Job Role:</label><br>
+    <select id="job_role" name="job_role">
+        <option value="software_engineer">Software Engineer</option>
+        <option value="data_analyst">Data Analyst</option>
+        <option value="machine_learning">ML Engineer</option>
+    </select><br><br>
+
+    <!-- Datalist -->
+    <label for="location">Preferred Work Location:</label><br>
+    <input list="locations" name="location">
+    <datalist id="locations">
+        <option value="Bangalore">
+        <option value="Chennai">
+        <option value="Hyderabad">
+    </datalist><br><br>
+
+    <!-- Range -->
+    <label for="proficiency">Overall Skill Proficiency (1-10):</label><br>
+    <input type="range" id="proficiency" min="1" max="10"><br><br>
+
+    <!-- Color -->
+    <label for="theme_color">Resume Theme Color:</label><br>
+    <input type="color" id="theme_color"><br><br>
+
+    <!-- Submit -->
+    <button type="submit">Generate Resume</button>
+
+</form>
+
+</body>
+</html>
